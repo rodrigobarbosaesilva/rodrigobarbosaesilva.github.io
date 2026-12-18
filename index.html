@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rodrigo Barbosa e Silva</title>
+<meta name="claude:search" content="Personal academic website of a researcher in AI and education, with a bilingual English and Portuguese toggle. The first screen draws his career as a subway map whose four colored lines (research, classrooms, public policy, ventures) meet at his current project. Below are sections on current work, ventures with a company timeline, publications and talks with event photos, education and contact.">
+<meta name="description" content="Rodrigo Barbosa e Silva — Senior Researcher at Columbia University's Transformative Learning Technologies Lab and founder of Livix. Public, teacher-governed AI for education.">
+<meta property="og:title" content="Rodrigo Barbosa e Silva">
+<meta property="og:description" content="Public, teacher-governed AI for education. Senior Researcher, TLTL, Columbia University. Founder, Livix.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--soft:light-dark(#4a5260,#a9b1bd);--rule:light-dark(#e3e6ea,#262b33);--card:light-dark(#f5f6f8,#161a21);--red:#e6261f;--blue:light-dark(#0a5cff,#4d8bff);--amber:#ffb400;--green:#00a05a;--st:light-dark(#ffffff,#0e1116)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+html[lang=en] .pt,html[lang=pt] .en{display:none}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+h1,h2,h3{line-height:1.08;margin:0}
+h1{font-size:clamp(36px,5.2vw,54px);font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin-bottom:20px}
+h3{font-size:19px;font-weight:600;margin-bottom:6px}
+p{margin:0 0 14px;max-width:68ch}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:10px max(5vw,16px)}
+header strong{font-weight:800;white-space:nowrap}
+nav{display:flex;gap:18px;overflow-x:auto;flex:1;justify-content:center}
+nav a{color:var(--ink);text-decoration:none;white-space:nowrap;font-weight:500;padding:10px 0}
+nav a:hover{color:var(--blue)}
+.lang{display:flex;border:2px solid var(--ink);border-radius:22px;overflow:hidden;flex:none}
+.lang button{font:600 14px Figtree,sans-serif;background:none;color:var(--ink);border:0;min-width:46px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center}
+.role{font-size:19px;color:var(--soft);margin:14px 0 18px}
+.lead{font-size:20px;line-height:1.45;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.cta a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:24px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.cta a.go{background:var(--blue);border-color:var(--blue);color:#fff}
+svg.map{width:100%;height:auto;display:block}
+.map text{font:600 15px Figtree,sans-serif;fill:var(--ink)}
+.map .ln{font-weight:800;font-size:15px}
+.map .big{font-size:19px;font-weight:800}
+.map .sub{font-weight:500;fill:var(--soft)}
+.map circle{fill:var(--st);stroke:var(--ink);stroke-width:3.5}
+.map path{fill:none;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}
+.alt{background:var(--card)}
+.about{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:start}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:6px}figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.pubs h3{margin:26px 0 12px}.pubs .cite{color:var(--soft)}
+.talks{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.item{background:var(--bg);border-top:6px solid var(--c,var(--blue));padding:20px 20px 8px}
+.band:not(.alt) .item{background:var(--card)}
+.item .when{font-size:14px;color:var(--soft);margin-bottom:8px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 40px;margin:8px 0 28px}
+.figs div{font-size:15px;color:var(--soft);max-width:22ch}
+.figs b{display:block;font-size:40px;line-height:1.1;color:var(--ink);font-weight:800}
+ul.list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+ul.list li{padding-left:22px;position:relative;max-width:80ch}
+ul.list li::before{content:"";position:absolute;left:0;top:.55em;width:11px;height:11px;border-radius:50%;border:3px solid var(--c,var(--blue))}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid currentColor;border-radius:24px;font-weight:600;text-decoration:none}
+footer{border-top:1px solid var(--rule);color:var(--soft);font-size:14px}
+.note{font-size:14px;color:var(--soft)}
+.vent{background:light-dark(#fff4f3,#1c1213)}
+.vhead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:start}
+.vhead .figs b{color:var(--red)}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:#fff;background:var(--red);border-radius:16px;padding:3px 12px;margin-bottom:12px}
+ol.tl{list-style:none;padding:0;margin:28px 0 8px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+ol.tl::before{content:"";position:absolute;left:0;right:0;top:9px;height:8px;border-radius:4px;background:var(--red)}
+ol.tl li{position:relative;padding:34px 10px 0 0;font-size:15px}
+ol.tl li::before{content:"";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:var(--st);border:4px solid var(--ink)}
+ol.tl b{display:block;font-size:20px;font-weight:800}
+.lead2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:12px}
+.lead2 .item{background:var(--bg)}
+@media(max-width:900px){.vhead{grid-template-columns:minmax(0,1fr)}ol.tl{grid-template-columns:minmax(0,1fr);gap:14px;padding-left:34px}ol.tl::before{left:5px;right:auto;top:0;bottom:0;width:8px;height:auto}ol.tl li{padding:0}ol.tl li::before{left:-34px;top:2px}}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}nav{display:none}}
+@media(max-width:900px){.about,.talks{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.lead{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <strong>Rodrigo Barbosa e Silva</strong>
+    <nav aria-label="Sections">
+      <a href="#about"><span class="en">About</span><span class="pt">Sobre</span></a>
+      <a href="#now"><span class="en">Current work</span><span class="pt">Trabalho atual</span></a>
+      <a href="#ventures"><span class="en">Ventures</span><span class="pt">Empreendimentos</span></a>
+      <a href="#publications"><span class="en">Publications</span><span class="pt">Publicações</span></a>
+      <a href="#education"><span class="en">Education</span><span class="pt">Formação</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="pt">Contato</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="btn-en" type="button" aria-pressed="true">EN</button>
+      <button id="btn-pt" type="button" aria-pressed="false">PT</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>Rodrigo Barbosa e Silva</h1>
+      <p class="role"><span class="en">Senior Researcher, Transformative Learning Technologies Lab, Columbia University · Founder, Livix</span><span class="pt">Pesquisador Sênior, Transformative Learning Technologies Lab, Columbia University · Fundador da Livix</span></p>
+      <p class="lead"><span class="en">I build public, teacher-governed AI for education: technology that public school systems own, and that helps teachers decide rather than deciding for them.</span><span class="pt">Construo IA pública e governada por professores para a educação: tecnologia que as redes públicas controlam e que ajuda o professor a decidir, em vez de decidir por ele.</span></p>
+      <div class="cta">
+        <a class="go" href="#now"><span class="en">What I'm working on</span><span class="pt">No que estou trabalhando</span></a>
+        <a href="#contact"><span class="en">Get in touch</span><span class="pt">Contato</span></a>
+      </div>
+    </div>
+    <svg class="map" viewBox="0 0 860 465" role="img" aria-labelledby="map-t">
+      <title id="map-t">Career drawn as a subway map: research, classroom, public policy and venture lines meet at the Teacher-Owned AI project.</title>
+      <path d="M130 120 H400 L580 300" style="stroke:var(--blue)"/>
+      <path d="M130 300 H580" style="stroke:var(--amber)"/>
+      <path d="M210 40 H510 L580 110 V300" style="stroke:var(--green)"/>
+      <path d="M220 420 H460 L580 300" style="stroke:var(--red)"/>
+      <text class="ln en" x="20" y="125" style="fill:var(--blue)">Research</text><text class="ln pt" x="20" y="125" style="fill:var(--blue)">Pesquisa</text>
+      <text class="ln en" x="10" y="305" style="fill:var(--amber)">Classrooms</text><text class="ln pt" x="10" y="305" style="fill:var(--amber)">Sala de aula</text>
+      <text class="ln en" x="100" y="45" style="fill:var(--green)">Policy</text><text class="ln pt" x="100" y="45" style="fill:var(--green)">Políticas</text>
+      <text class="ln en" x="110" y="425" style="fill:var(--red)">Ventures</text><text class="ln pt" x="110" y="425" style="fill:var(--red)">Empresas</text>
+      <g>
+        <circle cx="130" cy="120" r="9"/><circle cx="220" cy="120" r="9"/><circle cx="310" cy="120" r="9"/><circle cx="400" cy="120" r="9"/><circle cx="490" cy="210" r="9"/>
+        <circle cx="150" cy="300" r="9"/><circle cx="290" cy="300" r="9"/><circle cx="430" cy="300" r="9"/>
+        <circle cx="240" cy="40" r="9"/><circle cx="360" cy="40" r="9"/><circle cx="580" cy="165" r="9"/><circle cx="580" cy="230" r="9"/>
+        <circle cx="240" cy="420" r="9"/>
+        <circle cx="580" cy="300" r="17" style="stroke-width:6"/>
+      </g>
+      <text class="en" x="122" y="102">BSc Systems Analysis</text><text class="pt" x="122" y="102">Análise de Sistemas</text>
+      <text x="228" y="148" text-anchor="end"><tspan class="en">MSc 2012</tspan><tspan class="pt">Mestrado 2012</tspan></text>
+      <text x="294" y="148"><tspan class="en">PhD 2017</tspan><tspan class="pt">Doutorado 2017</tspan></text>
+      <text x="400" y="102" text-anchor="middle"><tspan class="en">Stanford postdoc 2018–20</tspan><tspan class="pt">Pós-doc Stanford 2018–20</tspan></text>
+      <text x="474" y="214" text-anchor="end">Columbia TLTL 2021–</text>
+      <text x="140" y="328"><tspan class="en">Robotics in public schools</tspan><tspan class="pt">Robótica em escolas públicas</tspan></text>
+      <text x="290" y="282" text-anchor="middle">Robótica Educacional, 2020</text>
+      <text x="365" y="328"><tspan class="en">Senac AI curriculum</tspan><tspan class="pt">Currículo de IA do Senac</tspan></text>
+      <text x="240" y="22" text-anchor="middle">Lemann Fellow 2015</text>
+      <text x="360" y="22" text-anchor="middle">RAPS 2017</text>
+      <text x="596" y="169"><tspan class="en">Congress hearings</tspan><tspan class="pt">Audiências no Congresso</tspan></text>
+      <text x="596" y="234"><tspan class="en">AI in Education Observatory</tspan><tspan class="pt">Observatório de IA na Educação</tspan></text>
+      <text x="240" y="448" text-anchor="middle">Livix</text>
+      <text class="big" x="605" y="297">Teacher-Owned AI</text>
+      <text class="sub" x="605" y="317"><tspan class="en">open public stack</tspan><tspan class="pt">infraestrutura pública aberta</tspan></text>
+    </svg>
+  </div>
+</section>
+
+<section class="band alt" id="about">
+  <div class="wrap about">
+    <div>
+      <h2><span class="en">About</span><span class="pt">Sobre</span></h2>
+      <p class="en">I work where learning sciences, Science and Technology Studies and public policy meet. I trained as a computer scientist, earned an MSc and a PhD in Technology and Society, and spent my doctoral visit and postdoc at Stanford with Paulo Blikstein, studying maker and digital fabrication spaces in education.</p>
+      <p class="pt">Trabalho onde se encontram as ciências da aprendizagem, os Estudos de Ciência, Tecnologia e Sociedade e as políticas públicas. Sou formado em computação, tenho mestrado e doutorado em Tecnologia e Sociedade e fiz o doutorado sanduíche e o pós-doutorado em Stanford com Paulo Blikstein, estudando espaços maker e de fabricação digital na educação.</p>
+      <p class="en">For more than a decade I have implemented educational robotics in Brazilian public school networks with free software and open hardware. Today I connect research, philanthropy and government: I help education networks decide how to adopt technology, and I build the tools myself. I also founded Livix, a payments company where I build regulated production systems.</p>
+      <p class="pt">Há mais de dez anos implanto robótica educacional em redes públicas brasileiras com software livre e hardware aberto. Hoje conecto pesquisa, filantropia e governo: ajudo redes de ensino a decidir como adotar tecnologia e construo as ferramentas eu mesmo. Também fundei a Livix, empresa de meios de pagamento onde construo sistemas regulados em produção.</p>
+      <div class="figs">
+        <div><b>10+</b><span class="en">years of robotics in public schools</span><span class="pt">anos de robótica em escolas públicas</span></div>
+        <div><b>3</b><span class="en">companies founded since 2005</span><span class="pt">empresas fundadas desde 2005</span></div>
+        <div><b>2021–</b><span class="en">Senior Researcher at Columbia</span><span class="pt">Pesquisador Sênior na Columbia</span></div>
+      </div>
+    </div>
+    <figure>
+      <img src="unesco.jpg" width="1400" height="864" alt="Rodrigo Barbosa e Silva speaking at a UNESCO podium beside the Digital Learning Week banner and the United Nations flag">
+      <figcaption><span class="en">Speaking at UNESCO Digital Learning Week 2025, UNESCO headquarters, Paris.</span><span class="pt">Palestra na UNESCO Digital Learning Week 2025, sede da UNESCO, Paris.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="now">
+  <div class="wrap">
+    <h2><span class="en">Current work</span><span class="pt">Trabalho atual</span></h2>
+    <div class="grid">
+      <div class="item" style="--c:var(--blue)">
+        <div class="when">Columbia University · 2021–</div>
+        <h3><span class="en">Transformative Learning Technologies Lab</span><span class="pt">Transformative Learning Technologies Lab</span></h3>
+        <p class="en">Senior Researcher. Applied research on technology, learning and public policy with education networks in Brazil.</p>
+        <p class="pt">Pesquisador Sênior. Pesquisa aplicada em tecnologia, aprendizagem e políticas públicas com redes de ensino no Brasil.</p>
+      </div>
+      <div class="item" style="--c:var(--red)">
+        <div class="when"><span class="en">In progress</span><span class="pt">Em andamento</span></div>
+        <h3>Teacher-Owned AI</h3>
+        <p class="en">An AI agent that explains assessment results to teachers in plain language and suggests next steps, while teachers decide. Approved by a Brazilian municipal education secretariat; the open, locally hosted stack will be reusable by any public school network.</p>
+        <p class="pt">Um agente de IA que explica ao professor, em linguagem simples, o que as avaliações dizem sobre cada estudante e sugere próximos passos, com a decisão sempre do professor. Aprovado por uma secretaria municipal de educação; a infraestrutura aberta e local poderá ser reutilizada por qualquer rede pública.</p>
+      </div>
+      <div class="item" style="--c:var(--green)">
+        <div class="when">Fundação Itaú</div>
+        <h3><span class="en">National Observatory on AI in Education</span><span class="pt">Observatório Nacional de IA na Educação</span></h3>
+        <p class="en">I mentor the Observatory's first cohort.</p>
+        <p class="pt">Oriento a primeira coorte do Observatório.</p>
+      </div>
+      <div class="item" style="--c:var(--green)">
+        <div class="when">Instituto Alana</div>
+        <h3><span class="en">Children's digital rights and AI</span><span class="pt">Direitos digitais de crianças e IA</span></h3>
+        <p class="en">Advisor on children's digital rights and AI. I have spoken at hearings of the Brazilian National Congress on the topic.</p>
+        <p class="pt">Assessor em direitos digitais de crianças e IA. Participei de audiências no Congresso Nacional sobre o tema.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band vent" id="ventures">
+  <div class="wrap">
+    <div class="vhead">
+      <div>
+        <span class="tag"><span class="en">Founder and CEO · since 2010</span><span class="pt">Fundador e CEO · desde 2010</span></span>
+        <h2><span class="en">Ventures</span><span class="pt">Empreendimentos</span></h2>
+        <h3><span class="en">Livix: financial technology for businesses</span><span class="pt">Livix: tecnologia financeira para empresas</span></h3>
+        <p class="en">I founded Livix in 2010 in Guarapuava, Paraná, and lead it as CEO. Livix (formerly LivCard and Liv) is a B2B financial technology company that brings together benefits cards, corporate payments and applied AI: a Visa corporate card with cost centers, benefits cards registered under Brazil's Workers' Food Program (PAT), and Livix AI.</p>
+        <p class="pt">Fundei a Livix em 2010, em Guarapuava, no Paraná, e a dirijo como CEO. A Livix (antes LivCard e Liv) é uma empresa B2B de tecnologia financeira que reúne cartões de benefícios, pagamentos corporativos e IA aplicada: cartão corporativo Visa com centros de custo, cartões de benefícios registrados no Programa de Alimentação do Trabalhador (PAT) e a Livix IA.</p>
+        <p class="en">Livix issues cards through a Banking-as-a-Service model and, since October 2026, operates in partnership with Visa.</p>
+        <p class="pt">A Livix emite cartões no modelo Banking as a Service e, desde outubro de 2026, opera em parceria com a Visa.</p>
+      </div>
+      <div class="figs">
+        <div><b>30k+</b><span class="en">cards issued</span><span class="pt">cartões emitidos</span></div>
+        <div><b>20k+</b><span class="en">people benefiting</span><span class="pt">vidas impactadas</span></div>
+        <div><b>15</b><span class="en">years in operation</span><span class="pt">anos de operação</span></div>
+      </div>
+    </div>
+    <ol class="tl">
+      <li><b>2010</b><span class="en">Founded in Guarapuava, Paraná</span><span class="pt">Fundação em Guarapuava (PR)</span></li>
+      <li><b>2013</b><span class="en">First card issued</span><span class="pt">Primeiro cartão emitido</span></li>
+      <li><b>2017</b><span class="en">EMV smart card developed in-house</span><span class="pt">Cartão inteligente EMV desenvolvido internamente</span></li>
+      <li><b>2020</b><span class="en">Accelerated in Silicon Valley</span><span class="pt">Aceleração no Vale do Silício</span></li>
+      <li><b>2021</b><span class="en">Network-branded cards via Banking as a Service</span><span class="pt">Cartões bandeirados via Banking as a Service</span></li>
+      <li><b>2024</b><span class="en">Venture capital investment</span><span class="pt">Investimento de fundo de venture capital</span></li>
+      <li><b>2026</b><span class="en">Visa partnership and Livix AI</span><span class="pt">Parceria com a Visa e Livix IA</span></li>
+    </ol>
+    <p class="note"><span class="en">Sources:</span><span class="pt">Fontes:</span> <a href="https://meulivix.com.br/pt-BR/about">Livix</a> · <a href="https://tiinside.com.br/en/02/10/2026/Livix-announces-partnership-with-Visa-and-presents-growth-plan-for-the-next-five-years./">TI Inside, Oct 2026</a> · <a href="https://www.letsmoney.com.br/noticias/livix-parceria-visa-cartao-corporativo/">Let's Money, Oct 2026</a></p>
+
+    <h3 style="margin-top:36px"><span class="en">Other ventures</span><span class="pt">Outros empreendimentos</span></h3>
+    <div class="lead2">
+      <div class="item" style="--c:var(--amber)">
+        <div class="when"><span class="en">Founder · since 2007</span><span class="pt">Fundador · desde 2007</span></div>
+        <h3>EBTE · Empresa Brasileira de Tecnologia Educacional</h3>
+        <p class="en">Educational robotics with free software and open hardware, implemented in public and private school networks in Paraná, including Guarapuava's municipal network.</p>
+        <p class="pt">Robótica educacional com software livre e hardware aberto, implantada em redes públicas e privadas do Paraná, entre elas a rede municipal de Guarapuava.</p>
+      </div>
+      <div class="item" style="--c:var(--green)">
+        <div class="when"><span class="en">Founder · 2005–2016</span><span class="pt">Fundador · 2005–2016</span></div>
+        <h3>SPQR Consultoria e Tecnologia</h3>
+        <p class="en">Public management consulting for municipalities: career and salary plans, social diagnoses and finance department reorganization.</p>
+        <p class="pt">Consultoria em gestão pública municipal: planos de cargos, carreiras e salários, diagnósticos sociais e organização de secretarias de finanças.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:36px"><span class="en">Leading technology and AI projects</span><span class="pt">Liderança de projetos de tecnologia e IA</span></h3>
+    <div class="lead2">
+      <div class="item" style="--c:var(--red)">
+        <div class="when">Livix · 2026</div>
+        <h3><span class="en">Livix AI</span><span class="pt">Livix IA</span></h3>
+        <p class="en">A proprietary AI layer that reads receipts and invoices, categorizes expenses, runs approval workflows and answers management questions in natural language.</p>
+        <p class="pt">Camada proprietária de IA que lê comprovantes e notas fiscais, categoriza despesas, conduz fluxos de aprovação e responde à diretoria em linguagem natural.</p>
+      </div>
+      <div class="item" style="--c:var(--amber)">
+        <div class="when">Senac São Paulo · UNESCO Digital Learning Week 2025</div>
+        <h3><span class="en">AI technical high-school curriculum</span><span class="pt">Ensino Médio Técnico em IA</span></h3>
+        <p class="en">Author of the curriculum for Senac São Paulo's AI technical high-school program, presented at UNESCO Digital Learning Week 2025.</p>
+        <p class="pt">Autor do currículo do Ensino Médio Técnico em Inteligência Artificial do Senac São Paulo, apresentado na UNESCO Digital Learning Week 2025.</p>
+      </div>
+      <div class="item" style="--c:var(--amber)">
+        <div class="when"><span class="en">Brazilian public school networks · 10+ years</span><span class="pt">Redes públicas brasileiras · mais de 10 anos</span></div>
+        <h3><span class="en">Educational robotics programs</span><span class="pt">Programas de robótica educacional</span></h3>
+        <p class="en">Implementing robotics and maker programs with free software (Logo) and open hardware (GoGo Board).</p>
+        <p class="pt">Implantação de robótica e cultura maker com software livre (Logo) e hardware aberto (GoGo Board).</p>
+      </div>
+      <div class="item" style="--c:var(--green)">
+        <div class="when"><span class="en">Secretariats, foundations, legislators</span><span class="pt">Secretarias, fundações, legisladores</span></div>
+        <h3><span class="en">Technology policy for education</span><span class="pt">Políticas de tecnologia para a educação</span></h3>
+        <p class="en">Advising on how to adopt technology and AI with quality, equity and children's rights in mind.</p>
+        <p class="pt">Assessoria sobre como adotar tecnologia e IA com qualidade, equidade e respeito aos direitos das crianças.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="publications">
+  <div class="wrap pubs">
+    <h2><span class="en">Publications and talks</span><span class="pt">Publicações e palestras</span></h2>
+    <div class="cols">
+      <div>
+        <h3><span class="en">Books and policy reports</span><span class="pt">Livros e relatórios de políticas</span></h3>
+        <ul class="list">
+          <li style="--c:var(--amber)">Barbosa e Silva, R.; Blikstein, P. <b>Robótica Educacional: Experiências Inovadoras na Educação Brasileira</b>. Porto Alegre: Penso, 2020.</li>
+          <li style="--c:var(--green)">Blikstein, P.; Barbosa e Silva, R.; Campos, F.; Macedo, L. <b>Tecnologias para uma educação com equidade: novo horizonte para o Brasil</b>. Todos pela Educação, 2021.</li>
+          <li style="--c:var(--green)">Blikstein, P.; Macedo, L.; Edelstein, M. L.; Campos, F.; Barbosa e Silva, R. et al. <b>Aprendizagem Híbrida? Orientações para regulamentação e adoção com qualidade, equidade e inclusão</b>. Fundação Telefônica Vivo, 2022.</li>
+          <li style="--c:var(--amber)">Barbosa e Silva, R.; Grochocki, L. R. <b>Robótica Educacional</b>. Guarapuava, 2009.</li>
+        </ul>
+        <h3><span class="en">Book chapters</span><span class="pt">Capítulos de livros</span></h3>
+        <ul class="list">
+          <li style="--c:var(--green)">Barbosa e Silva, R.; Blikstein, P. "Estudantes são o produto": como o "de graça" sai caro para as redes públicas de educação que doam os dados de alunos para as grandes plataformas de internet. In: <i>Tecnologias na educação: construção de políticas públicas</i>. Brasília: Câmara dos Deputados, 2022.</li>
+          <li style="--c:var(--blue)">Barbosa e Silva, R.; Merkle, L. E. Espaços de construção analógico-digital: entre fluxos, contrafluxos e outras correntes de robótica educacional no Brasil. In: <i>Docência no Ensino Superior</i>, v. 1, p. 53–86, 2021.</li>
+          <li style="--c:var(--blue)">Barbosa e Silva, R.; Merkle, L. E. Tecnologias educacionais: rumo a uma discussão em Ciência, Tecnologia e Sociedade. In: <i>Formação docente: princípios e fundamentos</i>. Atena, 2018.</li>
+          <li style="--c:var(--blue)">Barbosa e Silva, R.; Merkle, L. E. FabLearn, FabLab, MakerEd, Experimental Laboratories: towards a discussion of a theory of maker education from a Brazilian perspective. In: <i>Landscapes of Participatory Making, Modding and Hacking: Maker Culture and Makerspaces</i>. Cambridge Scholars Publishing, 2017.</li>
+          <li style="--c:var(--amber)">Barbosa e Silva, R.; Grochocki, L. R.; Merkle, L. E. Implantação de robótica educacional em Guarapuava/PR. In: <i>Ações institucionais de avaliação e disseminação de tecnologias educacionais</i>. JSM Comunicação, 2011.</li>
+        </ul>
+      </div>
+      <div>
+        <h3><span class="en">Theses</span><span class="pt">Teses e dissertações</span></h3>
+        <ul class="list">
+          <li style="--c:var(--blue)"><b>Além do movimento maker: um contraste de diferentes tendências em espaços de construção digital na Educação</b>. <span class="en">PhD dissertation, UTFPR, 2017.</span><span class="pt">Tese de doutorado, UTFPR, 2017.</span></li>
+          <li style="--c:var(--blue)"><b>Abordagem crítica de robótica educacional: Álvaro Vieira Pinto e Estudos de Ciência, Tecnologia e Sociedade</b>. <span class="en">MSc thesis, UTFPR, 2012.</span><span class="pt">Dissertação de mestrado, UTFPR, 2012.</span></li>
+        </ul>
+        <h3><span class="en">Selected conference papers</span><span class="pt">Trabalhos selecionados em eventos</span></h3>
+        <ul class="list">
+          <li style="--c:var(--blue)">Barbosa e Silva, R.; Merkle, L. E.; Blikstein, P. The Brazilian reception of computer laboratories by educational institutions. <i>4S/EASST Conference</i>, Barcelona, 2016.</li>
+          <li style="--c:var(--blue)">Barbosa e Silva, R.; Merkle, L. E. Perspectivas educacionais FabLearn: conceitos e práticas maker no Brasil. <i>1st FabLearn Brasil Conference</i>, 2016.</li>
+          <li style="--c:var(--blue)">Barbosa e Silva, R.; Kira, G.; Merkle, L. E. Da construção para o proceder digital: uma problematização de conceitos de projeto por meio de Vieira Pinto. <i>ESOCITE</i>, 2016.</li>
+          <li style="--c:var(--blue)">Castelini, P.; Amaral, M. A.; Barbosa e Silva, R. Women and the imaginary in computer courses at UTFPR. <i>ESOCITE</i>, 2016.</li>
+          <li style="--c:var(--blue)">Barbosa e Silva, R.; Merkle, L. E. Espaços de prototipação em ambientes educacionais brasileiros: uma discussão baseada em Álvaro Vieira Pinto. <i>IFIP 9.4 Latin American Workshop</i>, 2014.</li>
+          <li style="--c:var(--amber)">Barbosa e Silva, R.; Grochocki, L. R.; Merkle, L. E. Caso de implantação de robótica educacional em Guarapuava/PR. <i>Simpósio Brasileiro de Informática na Educação (SBIE)</i>, 2010.</li>
+        </ul>
+        <p class="note" style="margin-top:18px"><span class="en">Full list:</span><span class="pt">Lista completa:</span> <a href="https://scholar.google.com/citations?user=D0M0HlgAAAAJ&amp;hl=en">Google Scholar</a> · <a href="http://lattes.cnpq.br/7636563787150309">Lattes</a></p>
+      </div>
+    </div>
+
+    <div class="talks">
+      <figure>
+        <img src="robotics.jpg" width="1200" height="900" alt="Rodrigo Barbosa e Silva giving a talk on educational robotics to students, with a projected slide titled Robótica Educacional">
+        <figcaption><span class="en">Talk on educational robotics, 2017.</span><span class="pt">Palestra sobre robótica educacional, 2017.</span></figcaption>
+      </figure>
+      <div>
+        <h3 style="margin-top:0"><span class="en">Selected talks</span><span class="pt">Palestras selecionadas</span></h3>
+        <ul class="list">
+          <li style="--c:var(--red)"><b>UNESCO Digital Learning Week</b>, Paris, 2025. <span class="en">AI technical high-school curriculum for Senac São Paulo.</span><span class="pt">Currículo técnico de IA do Senac São Paulo.</span></li>
+          <li style="--c:var(--green)"><b><span class="en">Brazilian National Congress</span><span class="pt">Congresso Nacional</span></b>. <span class="en">Hearings on children's digital rights.</span><span class="pt">Audiências sobre direitos digitais de crianças.</span></li>
+          <li style="--c:var(--blue)"><b>Maker Faire Bay Area</b>, San Mateo, 2016. <span class="en">Science, Technology and Society and "making": Brazilian public school experience.</span><span class="pt">Ciência, Tecnologia e Sociedade e "making": a experiência da escola pública brasileira.</span></li>
+          <li style="--c:var(--blue)"><b>Maker Faire Rome</b>, 2014. Maker@BrazilianEd.</li>
+          <li style="--c:var(--red)"><b>Inteligência Artificial na Prática</b>. <span class="en">Content series on Instagram and LinkedIn.</span><span class="pt">Série de conteúdos no Instagram e no LinkedIn.</span></li>
+          <li style="--c:var(--amber)"><b><span class="en">Latin American Free Software Conference</span><span class="pt">Conferência Latino-americana de Software Livre</span></b>, Curitiba, 2005. <span class="en">Educational robotics with free software.</span><span class="pt">Robótica educacional com software livre.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="education">
+  <div class="wrap cols">
+    <div>
+      <h2><span class="en">Education</span><span class="pt">Formação</span></h2>
+      <ul class="list">
+        <li style="--c:var(--blue)"><b><span class="en">Postdoctoral Fellow</span><span class="pt">Pós-doutorado</span></b>, Stanford University, 2018–2020. <span class="en">Lemann Center fellow.</span><span class="pt">Bolsista do Lemann Center.</span></li>
+        <li style="--c:var(--blue)"><b><span class="en">PhD in Technology and Society</span><span class="pt">Doutorado em Tecnologia e Sociedade</span></b>, UTFPR, 2013–2017. <span class="en">Advisor: Luiz Ernesto Merkle. Visiting doctoral researcher at Stanford with Paulo Blikstein.</span><span class="pt">Orientador: Luiz Ernesto Merkle. Doutorado sanduíche em Stanford com Paulo Blikstein.</span></li>
+        <li style="--c:var(--blue)"><b><span class="en">MSc in Technology and Society</span><span class="pt">Mestrado em Tecnologia e Sociedade</span></b>, UTFPR, 2010–2012. <span class="en">Advisor: Luiz Ernesto Merkle.</span><span class="pt">Orientador: Luiz Ernesto Merkle.</span></li>
+        <li style="--c:var(--blue)"><b><span class="en">Graduate certificate in Information Systems Administration</span><span class="pt">Especialização em Administração de Sistemas de Informação</span></b>, Universidade Federal de Lavras, 2007–2008.</li>
+        <li style="--c:var(--blue)"><b><span class="en">BSc in Systems Analysis</span><span class="pt">Graduação em Análise de Sistemas</span></b> <span class="en">(now Computer Science)</span><span class="pt">(hoje Ciência da Computação)</span>, Unicentro, 1995–1999.</li>
+        <li style="--c:var(--blue)"><span class="en">Executive education: Stanford Ignite; Oxford, Integrity and Values in Government; Stanford Law, Law for Computer Science Professionals.</span><span class="pt">Formação complementar: Stanford Ignite; Oxford, Integrity and Values in Government; Stanford Law, Law for Computer Science Professionals.</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2><span class="en">Recognition</span><span class="pt">Reconhecimentos</span></h2>
+      <ul class="list">
+        <li style="--c:var(--green)">Lemann Fellow, <span class="en">Lemann Foundation</span><span class="pt">Fundação Lemann</span>, 2015</li>
+        <li style="--c:var(--green)"><span class="en">Public Leadership Program, RAPS and Lemann Foundation, 2017</span><span class="pt">Programa de Formação de Lideranças Públicas, RAPS e Fundação Lemann, 2017</span></li>
+        <li style="--c:var(--green)"><span class="en">Lemann Foundation Leaders Network</span><span class="pt">Rede de Líderes da Fundação Lemann</span></li>
+        <li style="--c:var(--green)"><span class="en">Reviewer, Revista Tecnologia e Sociedade, since 2017</span><span class="pt">Revisor da Revista Tecnologia e Sociedade, desde 2017</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap">
+    <h2><span class="en">Contact</span><span class="pt">Contato</span></h2>
+    <p class="en">I welcome conversations with education networks, researchers and funders working on public, open AI for education.</p>
+    <p class="pt">Converso com redes de ensino, pesquisadores e financiadores que trabalham com IA pública e aberta para a educação.</p>
+    <div class="links">
+      <a href="https://scholar.google.com/citations?user=D0M0HlgAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="http://lattes.cnpq.br/7636563787150309">Lattes</a>
+      <a href="https://www.linkedin.com/in/rodrigobarbosaesilva/">LinkedIn</a>
+      <a href="https://github.com/rodrigobarbosaesilva">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">© 2026 Rodrigo Barbosa e Silva</div>
+</footer>
+
+<script>
+{
+  const root = document.documentElement;
+  const be = document.getElementById('btn-en'), bp = document.getElementById('btn-pt');
+  const set = l => {
+    root.lang = l;
+    be.setAttribute('aria-pressed', l === 'en');
+    bp.setAttribute('aria-pressed', l === 'pt');
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  };
+  let saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  set(saved === 'pt' || saved === 'en' ? saved : ((navigator.language || '').startsWith('pt') ? 'pt' : 'en'));
+  be.addEventListener('click', () => set('en'));
+  bp.addEventListener('click', () => set('pt'));
+
+}
+</script>
+</body>
+</html>
